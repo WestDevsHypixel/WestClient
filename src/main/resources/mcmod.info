@@ -1,0 +1,16 @@
+[
+{
+  "modid": "westclient",
+  "name": "WestClient-0.0.2-mc1.8.9",
+  "description": "Client base for the WestClient mod.",
+  "version": "${version}",
+  "mcversion": "${mcversion}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["WestClient Team"],
+  "credits": "WestClient Team",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]

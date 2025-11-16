@@ -33652,7 +33652,6 @@ Adding 0 imports
 End  Processing: com\westclient\setup\UpdateChecker.java
 
 Start Processing: com\westclient\setup\UpdateHandler.java
-Warning: com\westclient\setup\UpdateHandler.java has CRLF line endings; consider switching to LF
 [method, com/westclient/setup/UpdateHandler/onClientTick, (Lnet/minecraftforge/fml/common/gameevent/TickEvent$ClientTickEvent;)V]
 No rename for class net/minecraftforge/fml/common/gameevent/TickEvent/ClientTickEvent
 No rename for field net/minecraftforge/fml/common/gameevent/TickEvent/phase
